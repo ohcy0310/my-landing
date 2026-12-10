@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" role="img" aria-labelledby="title description">
+  <title id="title">달려가는 겨울 사람</title>
+  <desc id="description">파란 겨울 옷을 입고 빠르게 달리는 사람의 일러스트</desc>
+  <g fill="none" stroke="#78bff5" stroke-linecap="round" stroke-width="8">
+    <path d="M22 86h72"/>
+    <path d="M48 116h58"/>
+    <path d="M18 146h74"/>
+  </g>
+  <g transform="translate(54 16)">
+    <ellipse cx="166" cy="321" rx="106" ry="17" fill="#347fd4" opacity=".12"/>
+    <circle cx="185" cy="77" r="42" fill="#f1bd98"/>
+    <path d="M145 72c4-39 41-55 72-36 15 9 19 26 17 42-21-7-46-18-63-34-3 17-12 28-26 28Z" fill="#13263c"/>
+    <path d="M145 79c-7 12-8 25-3 36 7-5 13-12 17-21Z" fill="#f1bd98"/>
+    <path d="M220 78c13-1 23 9 23 22-1 11-9 19-20 21Z" fill="#f1bd98"/>
+    <path d="M111 132c27-31 72-42 116-24 20 9 35 26 43 49l-50 37-46-35-52 27Z" fill="#347fd4"/>
+    <path d="M126 114c18-10 40-15 59-14l-9 63-69 27c-10-20-5-57 19-76Z" fill="#78bff5"/>
+    <path d="M210 111c25 5 45 20 58 43l-47 41-56-34Z" fill="#245ea5"/>
+    <path d="M128 119c-28 20-50 38-68 64" stroke="#f1bd98" stroke-linecap="round" stroke-width="22"/>
+    <path d="M64 180c-15 9-24 16-35 27" stroke="#f1bd98" stroke-linecap="round" stroke-width="18"/>
+    <path d="M263 143c26 13 43 28 57 48" stroke="#f1bd98" stroke-linecap="round" stroke-width="22"/>
+    <path d="M319 190c16 5 27 13 35 24" stroke="#f1bd98" stroke-linecap="round" stroke-width="18"/>
+    <path d="M128 184c10 45 19 88 27 126" stroke="#245ea5" stroke-linecap="round" stroke-width="34"/>
+    <path d="M153 307c-18 10-34 16-52 17" stroke="#13263c" stroke-linecap="round" stroke-width="24"/>
+    <path d="M215 185c31 34 57 67 80 101" stroke="#347fd4" stroke-linecap="round" stroke-width="34"/>
+    <path d="M294 283c17 11 29 19 42 23" stroke="#13263c" stroke-linecap="round" stroke-width="24"/>
+    <path d="M112 146c31 18 65 26 104 23" stroke="#dff3ff" stroke-linecap="round" stroke-width="10" opacity=".75"/>
+    <path d="M159 81c12 10 27 14 43 10" stroke="#13263c" stroke-linecap="round" stroke-width="7"/>
+    <circle cx="196" cy="80" r="4" fill="#13263c"/>
+    <path d="M208 92c-7 6-14 6-21 1" stroke="#c37a65" stroke-linecap="round" stroke-width="4"/>
+  </g>
+</svg>

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { content } from './content.js'
 import Waitlist from './components/Waitlist.jsx'
+import runningWinter from './assets/running-winter.svg'
 import './App.css'
 
 const THEME_STORAGE_KEY = 'theme'
@@ -152,9 +153,11 @@ function App() {
             </a>
           </div>
           <div className="hero-visual" aria-hidden="true">
-            <div className="hero-orb">
-              <span>✓</span>
-            </div>
+            <img
+              className="running-figure"
+              src={runningWinter}
+              alt=""
+            />
             <div className="hero-note hero-note-top">
               <span className="note-dot" />
               <span />

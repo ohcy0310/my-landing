@@ -237,26 +237,11 @@ h1 {
   box-shadow: inset 0 0 60px var(--frost-glow);
 }
 
-.hero-orb {
-  width: 180px;
-  height: 180px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  color: var(--paper);
-  background:
-    radial-gradient(
-      circle at 30% 24%,
-      var(--frost-highlight),
-      transparent 22%
-    ),
-    var(--primary);
-  box-shadow: 0 24px 60px var(--shadow);
-}
-
-.hero-orb span {
-  font-size: 72px;
-  font-weight: 800;
+.running-figure {
+  width: min(92%, 430px);
+  height: auto;
+  filter: drop-shadow(0 24px 30px var(--shadow));
+  transform: translateY(8px);
 }
 
 .hero-note {
@@ -691,13 +676,8 @@ footer p {
     min-height: 280px;
   }
 
-  .hero-orb {
-    width: 140px;
-    height: 140px;
-  }
-
-  .hero-orb span {
-    font-size: 56px;
+  .running-figure {
+    width: min(96%, 350px);
   }
 
   .hero-note {
