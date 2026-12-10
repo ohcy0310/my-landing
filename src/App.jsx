@@ -4,6 +4,20 @@ import Waitlist from './components/Waitlist.jsx'
 import './App.css'
 
 const THEME_STORAGE_KEY = 'theme'
+const SNOWFLAKE_COUNT = 42
+const SNOWFLAKES = Array.from(
+  { length: SNOWFLAKE_COUNT },
+  (_, index) => ({
+    left: (index * 47 + 7) % 100,
+    size: 4 + (index % 5) * 2,
+    duration: 10 + (index % 8) * 1.2,
+    delay: -((index * 0.63) % 14),
+    opacity: 0.35 + (index % 4) * 0.14,
+    driftStart: ((index % 7) - 3) * 8,
+    driftMid: ((index % 9) - 4) * 12,
+    driftEnd: ((index % 5) - 2) * 20,
+  }),
+)
 
 function getInitialTheme() {
   try {
@@ -49,6 +63,29 @@ function Icon({ name }) {
   )
 }
 
+function Snowfall() {
+  return (
+    <div className="snowfall" aria-hidden="true">
+      {SNOWFLAKES.map((flake, index) => (
+        <span
+          className="snowflake"
+          key={index}
+          style={{
+            '--snow-left': `${flake.left}%`,
+            '--snow-size': `${flake.size}px`,
+            '--snow-duration': `${flake.duration}s`,
+            '--snow-delay': `${flake.delay}s`,
+            '--snow-opacity': flake.opacity,
+            '--snow-drift-start': `${flake.driftStart}px`,
+            '--snow-drift-mid': `${flake.driftMid}px`,
+            '--snow-drift-end': `${flake.driftEnd}px`,
+          }}
+        />
+      ))}
+    </div>
+  )
+}
+
 function App() {
   const [theme, setTheme] = useState(getInitialTheme)
   const isDark = theme === 'dark'
@@ -70,6 +107,7 @@ function App() {
 
   return (
     <div className="site-shell">
+      <Snowfall />
       <header className="site-header">
         <div className="header-inner">
           <a className="brand" href="#top">
